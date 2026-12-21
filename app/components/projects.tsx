@@ -1,15 +1,10 @@
-"use client";
-
-import { useState } from "react";
+import Image from 'next/image'
 
 const projects = [
   {
     title: "Preventia Care",
-    description:
-      "Preventia Care is an AI-enhanced preventive medicine and primary care platform for healthcare professionals. It offers features such as AI-enabled diagnosis, secure messaging, and patient monitoring to improve patient care. ",
-    link: "https://mohabamroo.com",
-    preview: "/img/projects/preventia.png",
-    grid: "col-span-3 row-span-1",
+    description: "Care teams can monitor patients, exchange secure messages and review AI-assisted diagnoses in one place.",
+    preview: "/img/projects/preventia.webp",
     technologies: [
       "Django REST",
       "Angular",
@@ -25,11 +20,8 @@ const projects = [
   },
   {
     title: "Algomed Clinics",
-    description:
-      "Algomed Clinics is a platform that enables Canadian patients to book appointments with a primary physician. With the help of these technologies, the platform has successfully served over 15k patients.    ",
-    link: "https://mohabamroo.com",
-    preview: "/img/projects/algomed.png",
-    grid: "col-span-2 row-span-1",
+    description: "More than 15,000 patients have used this platform to book primary care appointments in Canada.",
+    preview: "/img/projects/algomed.webp",
     technologies: [
       "Django REST",
       "Angular",
@@ -51,12 +43,9 @@ const projects = [
   },
   {
     title: "ChurchPlan",
-    description:
-      "An integrated solution providing everything the church management and congregation need in one place. It replaces a variety of tools to accomplish various tasks. Integrated with 10 different chruches in Canada.",
-    link: "https://mohabamroo.com",
-    preview: "/img/projects/churchplan.png",
+    description: "Ten Canadian churches brought their administration and congregation tools together in one app.",
+    preview: "/img/projects/churchplan.webp",
     services: "Web, Mobile, Backend, DevOps, Scrum, Product Management",
-    grid: "col-span-2 row-span-1",
     technologies: [
       "Node.js",
       "Angular",
@@ -78,11 +67,8 @@ const projects = [
   },
   {
     title: "Credify",
-    description:
-      "Credify is a platform that extracts financial data from users to create a comprehensive financial behavior profile. The platform offers a mobile SDK and RESTful API for data extraction and a backend model using FastAPI, which is hosted on AWS. The project is designed to be scalable, secure, and highly accurate in data extraction and analysis.",
-    link: "https://mohabamroo.com",
-    preview: "/img/projects/credify.png",
-    grid: "col-span-3 row-span-1",
+    description: "A mobile SDK and API collect financial data for a FastAPI service that builds a profile of spending habits.",
+    preview: "/img/projects/credify.webp",
     technologies: [
       "Python",
       "FastAPI",
@@ -101,22 +87,16 @@ const projects = [
   },
   {
     title: "Laivent",
-    description:
-      "Laivent is an app designed to help users find and book underground and trending artists in Egypt for different events such as concerts, weddings, and corporate events. The platform offers a user-friendly interface and a wide range of artists, from singers to choreographers.",
-    link: "https://mohabamroo.com",
-    preview: "/img/projects/laivent.png",
-    grid: "col-span-3 row-span-1",
+    description: "Event organizers in Egypt can discover and book local artists, from singers to choreographers.",
+    preview: "/img/projects/laivent.webp",
     technologies: ["Node.js", "Flutter", "MongoDB", "Docker", "AWS"],
     period: "2021 - 2022",
     team: "1-3 people"
   },
   {
     title: "Check Me",
-    description:
-      "Check me is a marketplace mobile application that provides on-demand blood sampling services via multiple partner labs, offering a timely service within a two-hour window from the moment of booking.",
-    link: "https://mohabamroo.com",
-    preview: "/img/projects/checkme.png",
-    grid: "col-span-2 row-span-1",
+    description: "Patients can book a blood draw with a partner lab for a visit within two hours.",
+    preview: "/img/projects/checkme.webp",
     technologies: [
       "Node.js",
       "React Native",
@@ -130,11 +110,8 @@ const projects = [
   },
   {
     title: "Buzzbot",
-    description:
-      "BuzzBot is the 1st digital advertising roBot designed using AI technology to help you make your ads simply, reach your right customers and track your ads performance live without any hassle!",
-    link: "https://mohabamroo.com",
-    preview: "/img/projects/buzzbot.png",
-    grid: "col-span-2 row-span-1",
+    description: "Advertisers can create campaigns, choose an audience and track performance live.",
+    preview: "/img/projects/buzzbot.webp",
     technologies: [
       "Ruby on rails",
       "React Native",
@@ -147,11 +124,8 @@ const projects = [
   },
   {
     title: "Remoteplatz",
-    description:
-      "Remoteplatz is a platform that connects companies with remote software engineers. The platform offers a wide range of services, from hiring to managing remote teams. The platform is designed to be scalable, secure, and highly accurate in data extraction and analysis.",
-    link: "https://mohabamroo.com",
-    preview: "/img/projects/remoteplatz.png",
-    grid: "col-span-3 row-span-1",
+    description: "Companies can hire software engineers and manage their remote teams.",
+    preview: "/img/projects/remoteplatz.webp",
     technologies: [
       "Django REST",
       "Vue.js",
@@ -163,109 +137,37 @@ const projects = [
       "Sendgrid",
       "Firebase"
     ],
-    period: "2010 - 2021",
     team: "1-5 people"
   }
 ];
-const renderProject = (project: any) => (
-  <div className="card card-compact bg-base-100 shadow-xl h-full transition-all duration-500">
-    <figure>
-      <img className="object-cover" src={project.preview} alt="Preview" />
-    </figure>
-    <div className="card-body">
-      <h2 className="card-title">{project.title}</h2>
-      <p>
-        {project.description}
-        <br />
-        {project.featured && (
-          <>
-            <br />
-            <a className="text-accent" href={project.featured} target="_blank">
-              Featured Article
-            </a>
-            <br />
-          </>
-        )}
-        <br />
 
-        <span className="italic">Technologies</span>
-        <br />
-
-        <span>{project.technologies?.join(", ") || "N/A"}</span>
-        {project.services && (
-          <>
-            <br />
-            <br />
-            <span className="italic">Services</span>
-            <br />
-            <span>{project.services}</span>
-          </>
-        )}
-      </p>
-      <div className="card-actions justify-between">
-        <div className="badge badge-default text-xs italic">{project.team}</div>
-        <div className="badge badge-neutral text-xs">{project.period}</div>
-      </div>
+function Project({ project }: { project: typeof projects[number] }) {
+  return <article>
+    <div className="screen">
+      <Image unoptimized fill src={project.preview} alt={`${project.title} interface`} />
     </div>
-  </div>
-);
+    <h3>{project.title}</h3>
+    <p>{project.description}</p>
+    <details>
+      <summary>Project details<span className="sr-only"> for {project.title}</span></summary>
+      <p>{project.period && `${project.period} · `}Team of {project.team}</p>
+      <p>{project.technologies.join(' · ')}</p>
+      {project.featured && <a href={project.featured}>Read the CBC story</a>}
+    </details>
+  </article>
+}
+
 export default function ProjectsSection() {
-  const [visibleCards, setVisibleCards] = useState(projects.slice(0, 4));
-
-  const showMore = () => {
-    setVisibleCards(projects);
-  };
-  const showLess = () => {
-    setVisibleCards(projects.slice(0, 4));
-  };
-
-  return (
-    <div id="projects" className="hero min-200 py-10 my-10">
-      <div className="max-w-5xl">
-        <div className="text-center my-8">
-          <h1 className="text-3xl font-bold text-center text-bold text-secondary">
-            Projects & Works
-          </h1>
-        </div>
-        <div className="min-w-full">
-          <div className="grid grid-cols-5 gap-3 hidden lg:grid">
-            {visibleCards.map((project, idx) => (
-              <div key={idx} className={"h-full " + project.grid}>
-                {renderProject(project)}
-              </div>
-            ))}
-          </div>
-
-          <div className="grid grid-cols-5 gap-3 lg:hidden">
-            {visibleCards.map((project, idx) => (
-              <div key={idx} className={"h-full col-span-5"}>
-                {renderProject(project)}
-              </div>
-            ))}
-          </div>
-
-          {visibleCards.length < projects.length && (
-            <div className="flex justify-center items-center">
-              <button
-                className="btn-link text-white px-4 py-2 rounded-md mt-4 m-auto"
-                onClick={showMore}
-              >
-                Show more
-              </button>
-            </div>
-          )}
-          {visibleCards.length > 4 && (
-            <div className="flex justify-center items-center">
-              <button
-                className="btn-link text-white px-4 py-2 rounded-md mt-4 m-auto"
-                onClick={showLess}
-              >
-                Show Less
-              </button>
-            </div>
-          )}
-        </div>
-      </div>
+  return <section id="projects">
+    <h2>Selected work</h2>
+    <div className="grid">
+      {[1, 0, 2, 3].map(i => <Project key={projects[i].title} project={projects[i]} />)}
     </div>
-  );
+    <details className="archive">
+      <summary>More projects (4)</summary>
+      <div className="grid">
+        {projects.slice(4).map(project => <Project key={project.title} project={project} />)}
+      </div>
+    </details>
+  </section>
 }
