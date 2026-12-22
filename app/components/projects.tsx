@@ -147,6 +147,9 @@ function Project({ project }: { project: typeof projects[number] }) {
       <Image unoptimized fill src={project.preview} alt={`${project.title} interface`} />
     </div>
     <h3>{project.title}</h3>
+    <div className="tags" aria-label={`${project.title} technologies`}>
+      {project.technologies.slice(0, 4).map(technology => <span key={technology}>{technology}</span>)}
+    </div>
     <p>{project.description}</p>
     <details>
       <summary>Project details<span className="sr-only"> for {project.title}</span></summary>
