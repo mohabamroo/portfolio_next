@@ -37,6 +37,8 @@ p{margin:0 0 12px;color:var(--copy);max-width:54ch}
 .portrait img{object-fit:cover;filter:grayscale(1)}
 section,footer{border-top:1px solid var(--ink);padding:clamp(40px,6vw,80px) 0}
 section:nth-of-type(even){background:linear-gradient(90deg,transparent 0,var(--color-surface) 14%,var(--color-surface) 86%,transparent 100%)}
+.credibility{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:24px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.credibility div{display:flex;flex-direction:column;gap:4px}.credibility strong{font-size:clamp(2rem,4vw,3.2rem);color:var(--accent)}.credibility span{font-size:.92rem;color:var(--color-muted)}
 .screen{aspect-ratio:1.65;background:#e6e5db}
 article:nth-child(4n+2) .screen{background:#dce7ea}
 article:nth-child(4n+3) .screen{background:#efe1d9}
@@ -56,6 +58,7 @@ footer h2{margin:24px 0 8px}
 .links{margin:40px 0 16px;gap:8px 24px}
 @media(max-width:760px){
  .grid,.services,.hero{grid-template-columns:minmax(0,1fr);gap:32px}
+ .credibility{grid-template-columns:repeat(2,1fr);gap:20px 12px}
  h1{font-size:clamp(2.75rem,15vw,5rem)}
  header,nav{gap:12px}nav a{font-size:.92rem}
  .portrait{aspect-ratio:1.54}

@@ -42,6 +42,12 @@ export default function Home() {
         </div>
         <div className="portrait"><Image priority unoptimized fill src="/img/profile.jpg" alt="Mohab Amr" /></div>
       </div>
+      <section className="credibility" aria-label="At a glance">
+        <div><strong>6+</strong><span>years building products</span></div>
+        <div><strong>20+</strong><span>projects shipped</span></div>
+        <div><strong>15k</strong><span>patients served</span></div>
+        <div><strong>3</strong><span>product domains</span></div>
+      </section>
       <ProjectsSection />
       <section id="about" className="grid">
         <div>
