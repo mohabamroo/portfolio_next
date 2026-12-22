@@ -64,10 +64,10 @@ export default function Home() {
       </section>
       <section id="services">
         <h2>How I can help</h2>
-        <div id="skills" className="services">
-          <div><h3>Web & mobile</h3><p>From early user testing to shipping apps with React, Next.js, Angular and React Native.</p></div>
-          <div><h3>Backend</h3><p>REST APIs, data models and service architecture with Node.js, Django and PostgreSQL.</p></div>
-          <div><h3>Infrastructure</h3><p>Deployment pipelines with Docker, Kubernetes and Helm on AWS, Google Cloud and DigitalOcean.</p></div>
+        <div className="services">
+        <div className="service-card"><h3>Web & mobile</h3><p>From early user testing to shipping apps with React, Next.js, Angular and React Native.</p></div>
+        <div className="service-card"><h3>Backend</h3><p>REST APIs, data models and service architecture with Node.js, Django and PostgreSQL.</p></div>
+        <div className="service-card"><h3>Infrastructure</h3><p>Deployment pipelines with Docker, Kubernetes and Helm on AWS, Google Cloud and DigitalOcean.</p></div>
         </div>
       </section>
     </main>
