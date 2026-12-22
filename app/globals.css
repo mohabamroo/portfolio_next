@@ -48,6 +48,7 @@ summary::-webkit-details-marker{display:none}
 summary:after{content:'+';font-size:1.4rem}
 details[open]>summary:after{content:'−'}
 details p{font-size:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}.tags span{border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--color-muted);font:700 .75rem/1.2 monospace}
 .archive{margin-top:32px}
 .archive>summary{font-size:1.4rem;border-color:var(--ink)}
 .role{padding:14px 0;border-top:1px solid var(--line);align-items:baseline;display:grid;grid-template-columns:auto 1fr}
